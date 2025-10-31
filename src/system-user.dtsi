@@ -21,9 +21,9 @@
         memory-region = <&reserved>;
     };
 };
-// Custom IP map to UIO
-&axi_dma_0 {
-compatible = "generic-uio";
+/* Custom IP map to UIO */
+&yuyv_to_gray_thresh_0 {
+    compatible = "generic-uio";
 };
 
 
